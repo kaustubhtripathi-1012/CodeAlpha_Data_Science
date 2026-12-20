@@ -11,30 +11,29 @@ This repository contains the completed Data Science internship tasks for **CodeA
 ├── 2.csv
 ├── 3.csv
 ├── 4.csv
-└── codealpha_tasks-master/
-    ├── Task 1 Iris Flower Classification/
-    │   ├── Clean Data/
-    │   │   └── Iris.csv
-    │   ├── Task 1 (Iris Flower classification).ipynb
-    │   └── requirments.txt
-    ├── Task 2 Unemployment Analysis with python/
-    │   ├── Clean Data/
-    │   │   └── unemployment_in_india.csv
-    │   ├── Pictures/
-    │   ├── Task 2 Unemployment Analysis with Python.ipynb
-    │   └── requirments.txt
-    ├── Task 3 car price prediction with Machine Learning/
-    │   ├── Clean Data/
-    │   │   └── car data.csv
-    │   ├── Pictures/
-    │   ├── Task 3 car price prediction with Machine learning.ipynb
-    │   └── requirments.txt
-    └── Task 4 Sales Prediction using python/
-        ├── Clean Data/
-        │   └── Advertising.csv
-        ├── Pictures/
-        ├── Task 4 Sales prediction, using python.ipynb
-        └── requirments.txt
+├── Task 1 Iris Flower Classification/
+│   ├── Clean Data/
+│   │   └── Iris.csv
+│   ├── Task 1 (Iris Flower classification).ipynb
+│   └── requirments.txt
+├── Task 2 Unemployment Analysis with python/
+│   ├── Clean Data/
+│   │   └── unemployment_in_india.csv
+│   ├── Pictures/
+│   ├── Task 2 Unemployment Analysis with Python.ipynb
+│   └── requirments.txt
+├── Task 3 car price prediction with Machine Learning/
+│   ├── Clean Data/
+│   │   └── car data.csv
+│   ├── Pictures/
+│   ├── Task 3 car price prediction with Machine learning.ipynb
+│   └── requirments.txt
+└── Task 4 Sales Prediction using python/
+    ├── Clean Data/
+    │   └── Advertising.csv
+    ├── Pictures/
+    ├── Task 4 Sales prediction, using python.ipynb
+    └── requirments.txt
 ```
 
 ---
@@ -42,28 +41,28 @@ This repository contains the completed Data Science internship tasks for **CodeA
 ## Tasks Overview
 
 ### Task 1: Iris Flower Classification
-- **Folder:** `codealpha_tasks-master/Task 1 Iris Flower Classification`
+- **Folder:** `Task 1 Iris Flower Classification`
 - **Dataset:** `Iris.csv`
 - **Summary:** Classifies Iris flower species (*setosa*, *versicolor*, *virginica*) using flower measurements.
 - **Models Used:** Logistic Regression, K-Nearest Neighbors (KNN), and Gaussian Naive Bayes (`scikit-learn`).
 - **Libraries:** `pandas`, `numpy`, `seaborn`, `matplotlib`, `scikit-learn`.
 
 ### Task 2: Unemployment Analysis with Python
-- **Folder:** `codealpha_tasks-master/Task 2 Unemployment Analysis with python`
+- **Folder:** `Task 2 Unemployment Analysis with python`
 - **Dataset:** `unemployment_in_india.csv`
 - **Summary:** Performs data cleaning, missing-value handling, and exploratory data analysis on unemployment rates in India, including regional distributions, urban vs. rural comparisons, labor participation vs. unemployment rate, and trends over time.
 - **Visualizations:** Saved in `Pictures/` (histograms, boxplots, correlation heatmap, time-series trends, state/region breakdowns).
 - **Libraries:** `pandas`, `numpy`, `matplotlib`, `seaborn`.
 
 ### Task 3: Car Price Prediction with Machine Learning
-- **Folder:** `codealpha_tasks-master/Task 3 car price prediction with Machine Learning`
+- **Folder:** `Task 3 car price prediction with Machine Learning`
 - **Dataset:** `car data.csv`
 - **Summary:** Predicts car selling prices using a preprocessing pipeline (`SimpleImputer`, `OneHotEncoder`, `ColumnTransformer`) and `LinearRegression`, evaluated with RMSE and $R^2$ score.
 - **Visualizations:** Saved in `Pictures/` (actual vs. predicted prices, car age vs. selling price, correlation heatmap, fuel type & transmission breakdowns).
 - **Libraries:** `pandas`, `numpy`, `seaborn`, `matplotlib`, `scikit-learn`.
 
 ### Task 4: Sales Prediction using Python
-- **Folder:** `codealpha_tasks-master/Task 4 Sales Prediction using python`
+- **Folder:** `Task 4 Sales Prediction using python`
 - **Dataset:** `Advertising.csv`
 - **Summary:** Forecasts sales based on TV, radio, and newspaper advertising spend. Compares `LinearRegression`, `RandomForestRegressor`, and `GradientBoostingRegressor` using $R^2$ and RMSE, along with feature importance and budget analysis.
 - **Visualizations:** Saved in `Pictures/` (`eda_sales.png`, `budget_analysis.png`, `actual_vs_predicted.png`, `feature_importance.png`).
@@ -81,7 +80,7 @@ This repository contains the completed Data Science internship tasks for **CodeA
 
 2. Install dependencies for any task (for example, Task 1):
    ```bash
-   pip install -r "codealpha_tasks-master/Task 1 Iris Flower Classification/requirments.txt"
+   pip install -r "Task 1 Iris Flower Classification/requirments.txt"
    ```
 
 3. Open the `.ipynb` notebooks in Jupyter Notebook, JupyterLab, or VS Code to view and run the code.
